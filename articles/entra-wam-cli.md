@@ -136,7 +136,7 @@ Showing the picker is only half of it. The CLI also stores the chosen account's 
 - The API URL must be HTTPS, unless it is localhost.
 - HTTP redirects are disabled.
 - The config file is read from the exe's folder, never the current directory, so running the tool inside an untrusted folder cannot redirect your token.
-- Tokens are never printed.
+- Tokens are not printed unless you explicitly ask for it with a debugging flag.
 
 ### Shipping one file
 

@@ -178,7 +178,7 @@ Built in:
 
 - Signature (RS256 only), issuer, audience, lifetime and scope are validated.
 - The CLI sends the token only over HTTPS or to localhost, and does not follow redirects.
-- Tokens are never printed. The MSAL cache is DPAPI-encrypted per user.
+- Tokens are not printed unless you pass `--show-token`. The MSAL cache is DPAPI-encrypted per user.
 - Your code never handles the PRT. WAM holds it and returns only access tokens.
 
 Still needed before production:
