@@ -1,0 +1,12 @@
+bin/
+obj/
+publish/
+.env
+mycli.json
+
+# Terraform
+infra/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+tfplan
